@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Emir 👋
 
-<!--
-**EmirYetimoglu/EmirYetimoglu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an MSc Informatics student at Istanbul University with a BSc in Management Information Systems. I like finding out why something isn't working, then using data to explain it.
 
-Here are some ideas to get you started:
+**Looking for:** junior roles in business analysis, operations or data, in Istanbul or remote.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured project
+
+**[Earthquake Sentiment Analysis](https://github.com/EmirYetimoglu/Sentiment-analysis-with-R)** (R, tidytext, ggplot2)
+
+I analyzed 28,846 tweets about the 2023 Kahramanmaraş earthquakes. Negative words outweighed positive ones, 7.79% to 5.20%. I'm the first author of the [published article](https://dergipark.org.tr/tr/pub/ajit-e/article/1560635).
+
+## Experience
+
+**Project Support Intern, Nebim (ERP software):** handled customer requests and used SQL to investigate software issues.
+
+## Tools
+
+SQL · R · Python · C# · Excel · Power BI · Git
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/emir-yetimo%C4%9Flu-01a371235/) · [Email](mailto:emirryetimoglu@gmail.com)
