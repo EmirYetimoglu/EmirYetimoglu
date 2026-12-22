@@ -4,7 +4,11 @@ I'm an MSc Informatics student at Istanbul University with a BSc in Management I
 
 **Looking for:** junior roles in business analysis, operations or data, in Istanbul or remote.
 
-## Featured project
+## Featured projects
+
+**[IT Incident SLA Analysis](https://github.com/EmirYetimoglu/it-incident-sla-analysis)** (SQL, Python, pandas, matplotlib)
+
+I analyzed 24,918 IT support incidents to find which tickets miss their SLA. Incidents that stay with the first team meet SLA 78% of the time; those reassigned 3+ times meet it only 25% of the time.
 
 **[Earthquake Sentiment Analysis](https://github.com/EmirYetimoglu/Sentiment-analysis-with-R)** (R, tidytext, ggplot2)
 
