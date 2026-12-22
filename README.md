@@ -8,7 +8,11 @@ I'm an MSc Informatics student at Istanbul University with a BSc in Management I
 
 **[IT Incident SLA Analysis](https://github.com/EmirYetimoglu/it-incident-sla-analysis)** (SQL, Python, pandas, matplotlib)
 
-I analyzed 24,918 IT support incidents to find which tickets miss their SLA. Incidents that stay with the first team meet SLA 78% of the time; those reassigned 3+ times meet it only 25% of the time.
+I analyzed 24,918 IT support incidents to find which tickets miss their SLA. Incidents that stay with the first team meet SLA 78% of the time; those reassigned 3+ times meet it only 25% of the time. Includes a [Power BI dashboard kit](https://github.com/EmirYetimoglu/it-incident-sla-analysis/tree/main/powerbi).
+
+**[Incident Routing: Business Analysis Case Study](https://github.com/EmirYetimoglu/incident-routing-ba-case-study)** (business analysis, SQL, process mapping)
+
+I turned the SLA findings into an improvement proposal: as-is and to-be process maps, requirements and user stories with acceptance criteria, KPIs and a UAT and pilot plan.
 
 **[Earthquake Sentiment Analysis](https://github.com/EmirYetimoglu/Sentiment-analysis-with-R)** (R, tidytext, ggplot2)
 
